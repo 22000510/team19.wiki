@@ -17,3 +17,4 @@
 ###메뉴 선택하는 함수
 addStar():
 ###별점 추가하는 함수
+<img width="904" alt="KakaoTalk_20210509_163027536" src="https://user-images.githubusercontent.com/82192901/117564254-2be00380-b0e6-11eb-903b-4df0d870b1e5.png">
