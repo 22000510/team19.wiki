@@ -1,4 +1,4 @@
-![](file:///C:/Users/user/OneDrive/%EB%B0%94%ED%83%95%20%ED%99%94%EB%A9%B4/KakaoTalk_20210509_163027536.png)# 함수
+# 함수
 ## listCafe():
 ### 메뉴 리스트를 보여주는 함수
 ## addCafe(): 
@@ -13,3 +13,7 @@
 ### 메뉴 수정하기 함수
 ## deleteCafe(): 
 ### 메뉴 삭제하는 함수
+##selectCafe():
+###메뉴 선택하는 함수
+addStar():
+###별점 추가하는 함수
